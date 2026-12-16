@@ -1,8 +1,8 @@
 # Amber Signal
 
-[![bounty](https://img.shields.io/badge/bounty-best--stealth--game--20261216--1200-f2b33d)](https://make.fun)
-[![repo](https://img.shields.io/badge/repo-Abkhas%2Fstealth--fb6--20261216-8fd7c4)](https://github.com/Abkhas/stealth-fb6-20261216)
-[![license](https://img.shields.io/badge/license-MIT-7fd18a)](LICENSE)
+[![make.fun · best-stealth-game-20261216-1200](https://make.fun/badge/best-stealth-game-20261216-1200.svg)](https://make.fun/bounty/best-stealth-game-20261216-1200?utm_source=github&utm_medium=readme&utm_campaign=best-stealth-game-20261216-1200)
+[![rank](https://make.fun/badge/best-stealth-game-20261216-1200/Abkhas/stealth-fb6-20261216/rank.svg)](https://make.fun/bounty/best-stealth-game-20261216-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-stealth-game-20261216-1200)
+[![reward](https://make.fun/badge/best-stealth-game-20261216-1200/Abkhas/stealth-fb6-20261216/reward.svg)](https://make.fun/bounty/best-stealth-game-20261216-1200?utm_source=github&utm_medium=readme&utm_campaign=best-stealth-game-20261216-1200)
 
 A top-down stealth game in a night railway signal yard, made for the make.fun bounty
 `best-stealth-game-20261216-1200`. You walk the yard, take the glowing signal lamps, decide
